@@ -1,0 +1,23 @@
+[theme]
+base = "dark"
+primaryColor = "#0a84ff"
+backgroundColor = "#000000"
+secondaryBackgroundColor = "#1c1c1e"
+textColor = "#f5f5f7"
+linkColor = "#2997ff"
+linkUnderline = false
+# Apple's own system font on Apple devices, Inter everywhere else
+font = "-apple-system, BlinkMacSystemFont, Inter:https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400..700&display=swap"
+baseRadius = "10px"
+borderColor = "#2c2c2e"
+showWidgetBorder = false
+
+[client]
+toolbarMode = "minimal"
+showSidebarNavigation = false
+
+[server]
+maxUploadSize = 20
+
+[browser]
+gatherUsageStats = false

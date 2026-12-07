@@ -1,0 +1,34 @@
+{
+ "weights_from": "Kaggle notebook amiresamelsamahy/ghostgrid-followup-train",
+ "models": {
+  "with_reference": "ghostgrid.pt (8 input channels)",
+  "without_reference": "unet_noref.pt (4 input channels)"
+ },
+ "blend_rule": {
+  "edge": 4,
+  "change": "soft",
+  "no_history": true
+ },
+ "interval_lambda_by_group": {
+  "0": 2.526098981439638,
+  "1": 3.016313975583258,
+  "2": 2.5162246544104927,
+  "3": 3.124129433520437
+ },
+ "interval_groups": "group = 2 * (earlier image hidden) + (p_change >= 0.5); interval = fill +/- lambda * scale, per channel",
+ "alpha": 0.1,
+ "provenance_change_threshold": 0.5,
+ "input": "co-registered RGB uint8 images, about 0.2 m per pixel, 512 px tiles; masks uint8 with 1 = hidden",
+ "normalisation": {
+  "mean": [
+   0.485,
+   0.456,
+   0.406
+  ],
+  "std": [
+   0.229,
+   0.224,
+   0.225
+  ]
+ }
+}
